@@ -1,0 +1,14 @@
+<package>
+  <infos>
+    <name>Plandalf Application</name>
+    <description>Shop settings for Checkouts and Deadline timers</description>
+    <licence>MIT</licence>
+    <author>Plandalf</author>
+    <extensionId>com.plandalf.xwiki:application-plandalf-ui</extensionId>
+    <version>1.0.0</version>
+    <backupPack>false</backupPack>
+  </infos>
+  <files>
+    <file language="" defaultAction="0" type="customizable">XWiki.PlandalfSettings</file>
+  </files>
+</package>

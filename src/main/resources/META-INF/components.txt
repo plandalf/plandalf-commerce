@@ -1,0 +1,5 @@
+com.plandalf.xwiki.Buy
+com.plandalf.xwiki.Inline
+com.plandalf.xwiki.Timer
+com.plandalf.xwiki.Shop
+com.plandalf.xwiki.SettingsCheck

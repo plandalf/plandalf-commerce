@@ -1,0 +1,242 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xwikidoc version="1.4" reference="XWiki.PlandalfSettings" locale="">
+  <web>XWiki</web>
+  <name>PlandalfSettings</name>
+  <language />
+  <defaultLanguage />
+  <translation>0</translation>
+  <parent>XWiki.WebHome</parent>
+  <version>1.1</version>
+  <title>Plandalf</title>
+  <syntaxId>xwiki/2.1</syntaxId>
+  <hidden>true</hidden>
+  <content>Configure Plandalf in wiki administration.</content>
+  <class>
+    <name>XWiki.PlandalfSettings</name>
+    <host>
+      <name>host</name>
+      <number>1</number>
+      <prettyName>Plandalf host</prettyName>
+      <hint>Use a subdomain of plandalf.dev. Deadline timers need your shop's own host.</hint>
+      <size>40</size>
+      <classType>com.xpn.xwiki.objects.classes.StringClass</classType>
+    </host>
+    <mode>
+      <name>mode</name>
+      <number>2</number>
+      <prettyName>Default mode</prettyName>
+      <hint>Add your site's address in Plandalf under Settings &gt; Advanced &gt; Test domains and connect a Stripe test account. Without both the checkout is live even when you choose Test.</hint>
+      <size>1</size>
+      <values>live=Live|test=Test</values>
+      <displayType>select</displayType>
+      <multiSelect>0</multiSelect>
+      <classType>com.xpn.xwiki.objects.classes.StaticListClass</classType>
+    </mode>
+    <everywhere>
+      <name>everywhere</name>
+      <number>3</number>
+      <prettyName>Load on every page</prettyName>
+      <hint>Load the Plandalf script even without an element.</hint>
+      <size>1</size>
+      <values>no=No|yes=Yes</values>
+      <displayType>select</displayType>
+      <multiSelect>0</multiSelect>
+      <classType>com.xpn.xwiki.objects.classes.StaticListClass</classType>
+    </everywhere>
+  </class>
+  <object>
+    <name>XWiki.PlandalfSettings</name>
+    <number>0</number>
+    <className>XWiki.PlandalfSettings</className>
+    <class>
+      <name>XWiki.PlandalfSettings</name>
+      <host>
+        <name>host</name>
+        <number>1</number>
+        <prettyName>Plandalf host</prettyName>
+        <hint>Use a subdomain of plandalf.dev. Deadline timers need your shop's own host.</hint>
+        <size>40</size>
+        <classType>com.xpn.xwiki.objects.classes.StringClass</classType>
+      </host>
+      <mode>
+        <name>mode</name>
+        <number>2</number>
+        <prettyName>Default mode</prettyName>
+        <hint>Add your site's address in Plandalf under Settings &gt; Advanced &gt; Test domains and connect a Stripe test account. Without both the checkout is live even when you choose Test.</hint>
+        <size>1</size>
+        <values>live=Live|test=Test</values>
+        <displayType>select</displayType>
+        <multiSelect>0</multiSelect>
+        <classType>com.xpn.xwiki.objects.classes.StaticListClass</classType>
+      </mode>
+      <everywhere>
+        <name>everywhere</name>
+        <number>3</number>
+        <prettyName>Load on every page</prettyName>
+        <hint>Load the Plandalf script even without an element.</hint>
+        <size>1</size>
+        <values>no=No|yes=Yes</values>
+        <displayType>select</displayType>
+        <multiSelect>0</multiSelect>
+        <classType>com.xpn.xwiki.objects.classes.StaticListClass</classType>
+      </everywhere>
+    </class>
+    <property>
+      <host>admin.plandalf.dev</host>
+    </property>
+    <property>
+      <mode>live</mode>
+    </property>
+    <property>
+      <everywhere>no</everywhere>
+    </property>
+  </object>
+  <object>
+    <name>XWiki.PlandalfSettings</name>
+    <number>0</number>
+    <className>XWiki.ConfigurableClass</className>
+    <class>
+      <name>XWiki.ConfigurableClass</name>
+      <displayInCategory>
+        <name>displayInCategory</name>
+        <number>1</number>
+        <prettyName>displayInCategory</prettyName>
+        <hint />
+        <size>40</size>
+        <classType>com.xpn.xwiki.objects.classes.StringClass</classType>
+      </displayInCategory>
+      <displayInSection>
+        <name>displayInSection</name>
+        <number>2</number>
+        <prettyName>displayInSection</prettyName>
+        <hint />
+        <size>40</size>
+        <classType>com.xpn.xwiki.objects.classes.StringClass</classType>
+      </displayInSection>
+      <configurationClass>
+        <name>configurationClass</name>
+        <number>3</number>
+        <prettyName>configurationClass</prettyName>
+        <hint />
+        <size>40</size>
+        <classType>com.xpn.xwiki.objects.classes.StringClass</classType>
+      </configurationClass>
+      <heading>
+        <name>heading</name>
+        <number>4</number>
+        <prettyName>heading</prettyName>
+        <hint />
+        <size>40</size>
+        <classType>com.xpn.xwiki.objects.classes.StringClass</classType>
+      </heading>
+      <scope>
+        <name>scope</name>
+        <number>5</number>
+        <prettyName>scope</prettyName>
+        <hint />
+        <size>1</size>
+        <values>WIKI</values>
+        <displayType>select</displayType>
+        <multiSelect>0</multiSelect>
+        <classType>com.xpn.xwiki.objects.classes.StaticListClass</classType>
+      </scope>
+      <sectionOrder>
+        <name>sectionOrder</name>
+        <number>6</number>
+        <prettyName>sectionOrder</prettyName>
+        <hint />
+        <size>40</size>
+        <numberType>integer</numberType>
+        <classType>com.xpn.xwiki.objects.classes.NumberClass</classType>
+      </sectionOrder>
+      <codeToExecute>
+        <name>codeToExecute</name>
+        <number>7</number>
+        <prettyName>codeToExecute</prettyName>
+        <hint />
+        <size>40</size>
+        <rows>5</rows>
+        <editor>PureText</editor>
+        <contenttype>PureText</contenttype>
+        <classType>com.xpn.xwiki.objects.classes.TextAreaClass</classType>
+      </codeToExecute>
+    </class>
+    <property>
+      <displayInCategory>other</displayInCategory>
+    </property>
+    <property>
+      <displayInSection>Plandalf</displayInSection>
+    </property>
+    <property>
+      <configurationClass>XWiki.PlandalfSettings</configurationClass>
+    </property>
+    <property>
+      <heading>Plandalf</heading>
+    </property>
+    <property>
+      <scope>WIKI</scope>
+    </property>
+    <property>
+      <sectionOrder>800</sectionOrder>
+    </property>
+    <property>
+      <codeToExecute>{{info}}
+For the host, use admin.plandalf.dev or your shop's address, such as shop.plandalf.dev, without https:~/~/. Deadline timers need your own shop's address.
+
+To use Test, first add this wiki's address in Plandalf under Settings, Advanced, Test domains, and connect a Stripe test account. Without both, checkouts are live even when you choose Test.
+{{/info}}</codeToExecute>
+    </property>
+  </object>
+  <object>
+    <name>XWiki.PlandalfSettings</name>
+    <number>0</number>
+    <className>XWiki.XWikiRights</className>
+    <class>
+      <name>XWiki.XWikiRights</name>
+      <groups>
+        <name>groups</name>
+        <number>1</number>
+        <prettyName>groups</prettyName>
+        <hint />
+        <size>40</size>
+        <classType>com.xpn.xwiki.objects.classes.GroupsClass</classType>
+      </groups>
+      <levels>
+        <name>levels</name>
+        <number>2</number>
+        <prettyName>levels</prettyName>
+        <hint />
+        <size>40</size>
+        <classType>com.xpn.xwiki.objects.classes.LevelsClass</classType>
+      </levels>
+      <users>
+        <name>users</name>
+        <number>3</number>
+        <prettyName>users</prettyName>
+        <hint />
+        <size>40</size>
+        <classType>com.xpn.xwiki.objects.classes.UsersClass</classType>
+      </users>
+      <allow>
+        <name>allow</name>
+        <number>4</number>
+        <prettyName>allow</prettyName>
+        <hint />
+        <size>40</size>
+        <classType>com.xpn.xwiki.objects.classes.BooleanClass</classType>
+      </allow>
+    </class>
+    <property>
+      <groups>XWiki.XWikiAdminGroup</groups>
+    </property>
+    <property>
+      <levels>edit,delete</levels>
+    </property>
+    <property>
+      <users />
+    </property>
+    <property>
+      <allow>1</allow>
+    </property>
+  </object>
+</xwikidoc>
